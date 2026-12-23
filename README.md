@@ -1,4 +1,4 @@
-# Gradle Maven Central Publishing Plugin
+# Maven Central Publishing Gradle Plugin
 
 [![Gradle Plugin Portal](https://img.shields.io/gradle-plugin-portal/v/io.github.sgtsilvio.gradle.maven-central-publishing?color=brightgreen&style=for-the-badge)](https://plugins.gradle.org/plugin/io.github.sgtsilvio.gradle.maven-central-publishing)
 [![GitHub](https://img.shields.io/github/license/sgtsilvio/gradle-maven-central-publishing?color=brightgreen&style=for-the-badge)](LICENSE)

@@ -13,7 +13,7 @@ plugins {
 group = "io.github.sgtsilvio.gradle"
 
 metadata {
-    readableName = "Gradle Maven Central Publishing Plugin"
+    readableName = "Maven Central Publishing Gradle Plugin"
     description = "Gradle plugin to ease publishing to Maven Central"
     license {
         apache2()

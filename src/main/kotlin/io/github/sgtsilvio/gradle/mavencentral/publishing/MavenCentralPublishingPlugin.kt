@@ -24,7 +24,7 @@ class MavenCentralPublishingPlugin : Plugin<Project> {
     override fun apply(project: Project) {
         project.pluginManager.apply(MavenPublishPlugin::class)
         project.pluginManager.apply(SigningPlugin::class)
-        val publishingExtension = project.extensions.getByType(PublishingExtension::class)
+        val publishingExtension = project.extensions.getByType<PublishingExtension>()
         val outputDirectory = project.layout.buildDirectory.dir("maven-central-publishing")
         val stagingRepositoryDirectory = outputDirectory.map { it.dir("staging-repository") }
         publishingExtension.repositories.maven {

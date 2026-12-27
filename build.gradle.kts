@@ -13,6 +13,7 @@ plugins {
 group = "io.github.sgtsilvio.gradle"
 
 metadata {
+    moduleName = "$group.mavencentral.publishing"
     readableName = "Maven Central Publishing Gradle Plugin"
     description = "Gradle plugin to ease publishing to Maven Central"
     license {
@@ -31,6 +32,7 @@ metadata {
 
 kotlin {
     jvmToolchain(25)
+    compilerOptions.moduleName = metadata.moduleName
 }
 
 tasks.compileKotlin {
@@ -60,7 +62,7 @@ gradlePlugin {
     plugins {
         create("mavenCentralPublishing") {
             id = "$group.maven-central-publishing"
-            implementationClass = "$group.mavencentral.publishing.MavenCentralPublishingPlugin"
+            implementationClass = "${metadata.moduleName.get()}.MavenCentralPublishingPlugin"
             tags = listOf("maven-central", "maven-central-portal", "publishing")
             compatibility {
                 features {
